@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  color: #111412;
+  background: #f5f2ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f5f2ec; }
+* { box-sizing: border-box; }
+::selection { background: #17372d; color: white; }
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-[1480px] px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply text-[10px] sm:text-[11px] font-semibold uppercase tracking-[.24em] text-ink/60; }
+  .display-title { @apply font-display text-5xl leading-[.94] sm:text-6xl lg:text-7xl xl:text-[88px]; }
+  .section-title { @apply font-display text-4xl leading-none sm:text-5xl lg:text-6xl; }
+  .btn-primary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-[7px] bg-forest px-6 py-3 text-xs font-semibold uppercase tracking-[.13em] text-white transition duration-300 hover:-translate-y-0.5 hover:bg-ink hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-forest/30; }
+  .btn-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-[7px] border border-ink/20 bg-transparent px-6 py-3 text-xs font-semibold uppercase tracking-[.13em] text-ink transition duration-300 hover:border-ink hover:bg-ink hover:text-white; }
+  .field { @apply h-12 w-full rounded-[7px] border border-ink/20 bg-white px-4 text-sm outline-none transition focus:border-forest focus:ring-2 focus:ring-forest/10; }
+  .card-radius { border-radius: 7px; }
+}
+
+.soft-grid {
+  background-image: linear-gradient(rgba(17,20,18,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(17,20,18,.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .08;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.image-zoom img { transition: transform .7s cubic-bezier(.2,.65,.25,1); }
+.image-zoom:hover img { transform: scale(1.04); }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+.perfume-loader-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: radial-gradient(circle at center, black 0%, transparent 74%);
+  -webkit-mask-image: radial-gradient(circle at center, black 0%, transparent 74%);
+}
