@@ -12,8 +12,8 @@ const fadeUp = { hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0 } }
 export default function HomePage() {
   return (
     <PageShell>
-      <section className="container-page pt-3 sm:pt-6">
-        <div className="grain relative min-h-[650px] overflow-hidden rounded-[7px] bg-[#1a1412] text-white sm:min-h-[700px] lg:min-h-[730px]">
+      <section className="">
+        <div className="  grain relative min-h-[650px] overflow-hidden rounded-[7px] bg-[#1a1412] text-white sm:min-h-[700px] lg:min-h-[730px]">
           <img src={editorialImages.hero} alt="Luxury perfume in a dark editorial setting" decoding="async" className="absolute inset-0 h-full w-full object-cover opacity-75" />
           <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,9,8,.90)_0%,rgba(10,9,8,.64)_42%,rgba(10,9,8,.14)_72%,rgba(10,9,8,.2)_100%)]" />
           <div className="relative z-10 flex min-h-[650px] max-w-3xl flex-col justify-end px-6 pb-10 pt-16 sm:min-h-[700px] sm:px-10 sm:pb-14 lg:min-h-[730px] lg:px-16 lg:pb-16">
